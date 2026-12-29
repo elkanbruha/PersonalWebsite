@@ -1,5 +1,4 @@
 import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
 import fs from 'node:fs'
 import path from 'node:path'
 
@@ -26,7 +25,7 @@ function staticSubpages() {
 }
 
 export default defineConfig({
-  plugins: [react(), staticSubpages()],
+  plugins: [staticSubpages()],
   server: {
     // Safari caches dev modules hard enough that an edit can look like it
     // never happened, and the demo windows frame separately-built apps whose
